@@ -1,4 +1,4 @@
-# InterviewIQ – AI-Powered Smart Interview Preparation & Evaluation System.
+InterviewIQ – AI-Powered Smart Interview Preparation & Evaluation System.
 
 ## Overview
 
