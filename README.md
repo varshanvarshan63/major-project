@@ -51,7 +51,7 @@ InterviewIQ is an AI-powered web application designed to help students and job s
 
 * MongoDB
 
-### Artificial Intelligence
+### Artificial Intelligence.
 
 * Gemini API / Claude API / OpenAI API
 * Natural Language Processing (NLP)
