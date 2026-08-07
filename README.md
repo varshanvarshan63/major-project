@@ -1,5 +1,6 @@
 #InterviewIQ – AI-Powered Smart Interview Preparation & Evaluation System.
 
+
 ## Overview
 
 InterviewIQ is an AI-powered web application designed to help students and job seekers prepare for technical and HR interviews. The platform provides personalized interview questions, resume analysis, AI-generated feedback, performance tracking, and skill improvement recommendations. Its goal is to simulate real interview experiences and improve users' confidence before actual job interviews.
